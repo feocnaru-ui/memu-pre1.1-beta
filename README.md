@@ -1,2 +1,1 @@
-# memu-pre1.1-beta
-🚨 ¡ALERTA EN LA RED! MEMU SE ACTUALIZA: SOPORTE MULTI-ROM Y MODO 100 % PORTABLE 🚨 
+# nd.......
